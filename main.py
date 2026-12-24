@@ -38,6 +38,8 @@ def check_recipe(text):
         raise ValueError("recipe must not carry surrounding whitespace")
     if "protein" not in text:
         raise ValueError("recipe must name its protein payoff")
+    if "no cooking" not in text:
+        raise ValueError("recipe must stay inside five minutes")
     return text
 
 
